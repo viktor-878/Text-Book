@@ -6,7 +6,7 @@ FILETYPES_NAME = files
 
 CC = gcc
 CFLAGS = -Wall -Wextra -O2 -Iinclude
-LDFLAGS = -lXm -lXt -lX11 -lXpm -lyk -larchive
+LDFLAGS = -lXm -lXt -lX11 -lXpm -lYk -larchive
 
 RESOURCES_DIR = resources
 GZI_ICON = $(RESOURCES_DIR)/$(ICON_NAME).gzi
