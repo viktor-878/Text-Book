@@ -1,6 +1,6 @@
 #include <Xm/Xm.h>
 #include <Xm/RowColumn.h>
-#include <yk/window.h>
+#include <Yk/window.h>
 #include <Xm/Text.h>
 #include <Xm/PushB.h>
 #include <Xm/FileSB.h>
@@ -13,9 +13,9 @@
 #include <X11/keysym.h>
 #include <X11/Xlib.h>
 #include <X11/xpm.h>
-#include <yk/gzi.h>
-#include <yk/style.h>
-#include <yk/bundle.h>
+#include <Yk/gzi.h>
+#include <Yk/style.h>
+#include <Yk/bundle.h>
 #include <unistd.h>
 #include <libgen.h>
 #include <string.h>
